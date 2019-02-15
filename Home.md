@@ -1,4 +1,5 @@
 Welcome to the helloworld-RicardoJimenez10 wiki!
+
 VPN
 Empecemos por lo básico. VPN son las siglas de Virtual Private Network, o red privada virtual que, a diferencia de otras palabras informáticas más crípticas como DNS o HTTP, sí nos dan pistas bastante precisas sobre en qué consisten.
 La palabra clave aquí es virtual, pues es esta propiedad la que genera la necesidad de la VPN en sí, así como la que permite a las conexiones VPN ofrecerte los múltiples usos que veremos más adelante.
@@ -9,7 +10,6 @@ Una conexión T1 es un paquete compuesto por 24 canales de multiplexado por divi
 
 DSL
 DSL (Digital Subscriber Line o Línea de Abonado Digital) es una solución de conectividad que utiliza los espectros de frecuencia no utilizados para el transporte de voz en la recepción mediante el par de cobre convencional.
-
 De esta manera se pueden diferenciar en nuestra línea telefónica dos canales independientes:
 - Un canal de alta velocidad (recepción y envío de datos). 
 - Un canal para la comunicación normal de voz / fax (servicio telefónico básico).
@@ -80,4 +80,27 @@ Tratar los dispositivos como ficheros.
 
 SOA
 La Arquitectura Orientada a Servicios (SOA, siglas del inglés Service Oriented Architecture) es un estilo de arquitectura de TI que se apoya en la orientación a servicios. La orientación a servicios es una forma de pensar en servicios, su construcción y sus resultados. Un servicio es una representación lógica de una actividad de negocio que tiene un resultado de negocio específico (ejemplo: comprobar el crédito de un cliente, obtener datos de clima, consolidar reportes de perforación).
+
+StringBuilder
+A mutable sequence of characters. This class provides an API compatible with StringBuffer, but with no guarantee of synchronization. This class is designed for use as a drop-in replacement for StringBuffer in places where the string buffer was being used by a single thread (as is generally the case). Where possible, it is recommended that this class be used in preference to StringBuffer as it will be faster under most implementations.
+The principal operations on a StringBuilder are the append and insert methods, which are overloaded so as to accept data of any type. Each effectively converts a given datum to a string and then appends or inserts the characters of that string to the string builder. The append method always adds these characters at the end of the builder; the insert method adds the characters at a specified point.
+
+Casting
+Un casting es una operación especial que nos permite realizar una conversión entre tipos, es algo que hemos comentado en varios posts, que algunos tipos no son compatibles entre sí como int y double.
+
+Pila
+Es una lista ordinal o estructura de datos en la que el modo de acceso a sus elementos es de tipo LIFO (del inglés Last In First Out, último en entrar, primero en salir) que permite almacenar y recuperar datos. Se aplica en multitud de ocasiones en informática debido a su simplicidad y ordenación implícita en la propia estructura. Representación gráfica de una pila
+Para el manejo de los datos se cuenta con dos operaciones básicas: apilar (push), que coloca un objeto en la pila, y su operación inversa, retirar (o desapilar, pop), que retira el último elemento apilado.
+
+PUBLIC
+Es el modificador de acceso del método. Pueden ser public (cualquier clase en cualquier paquete puede acceder al método), private (el método sólo puede usarse dentro de la misma clase) o protected (solo quienes hereden de dicha clase pueden acceder al método).
+
+STATIC
+Indica que no es necesario crear una instancia de la clase para acceder al método. Corresponde a la clase en general, mas no a una intancia.
+
+VOID
+Indica el tipo de objeto que regresa la función. En este caso la función no regresa ningún valor, por eso es void. Si una función regresara un texto sería String, si regresara un número entero sería int, etc.
+
+MAIN(STRING[] ARGS)
+Nombre del método principal para ejecutar en consola con el JVM. Entre los paréntesis está el parámetro que recibe, en este caso un array (arreglo) que contiene strings; este array dentro del método se le identificará con el nombre args.
 
